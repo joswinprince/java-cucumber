@@ -1,0 +1,7 @@
+version: "3.8"
+services:
+  cucumber-tests:
+    build: .
+    volumes:
+      - ./target:/usr/src/app/target
+    container_name: cucumber-runner
