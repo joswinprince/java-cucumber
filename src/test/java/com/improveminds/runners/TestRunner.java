@@ -8,7 +8,8 @@ import io.cucumber.junit.CucumberOptions;
 @CucumberOptions(
         features = "src/test/resources/features",
         glue = {"com.improveminds.stepdefs"},
-        plugin = {"pretty", "html:target/cucumber-report.html"},
+        plugin = {"pretty",
+         "html:target/cucumber-report.html"},
         monochrome = true
 )
 public class TestRunner {
